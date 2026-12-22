@@ -1,0 +1,18 @@
+{
+    "Showing": "Menampilkan",
+    "to": "sampai",
+    "of": "dari",
+    "results": "hasil",
+    "Pagination Navigation": "Navigasi halaman",
+    "Go to page :page": "Ke halaman :page",
+    "Previous": "Sebelumnya",
+    "Next": "Berikutnya",
+    "Forbidden": "Anda tidak memiliki akses ke halaman ini",
+    "Not Found": "Halaman tidak ditemukan",
+    "Page Not Found": "Halaman tidak ditemukan",
+    "Page Expired": "Halaman kedaluwarsa, muat ulang lalu coba lagi",
+    "Too Many Requests": "Terlalu banyak permintaan, coba lagi sebentar lagi",
+    "Server Error": "Terjadi kesalahan pada server",
+    "Service Unavailable": "Layanan sedang tidak tersedia",
+    "Unauthorized": "Anda belum masuk atau tidak berhak"
+}
