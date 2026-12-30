@@ -34,6 +34,11 @@ class SiapkanSimonGu extends Command
             }
         });
 
+        // Impor data dijalankan sekali saja (tercatat di tabel migrations), setelah data referensi ada
+        if ($this->call('migrate', ['--path' => 'database/data-migrations', '--force' => true]) !== self::SUCCESS) {
+            return self::FAILURE;
+        }
+
         return $this->buatAdmin();
     }
 
