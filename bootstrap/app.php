@@ -11,6 +11,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Railway mengakhiri HTTPS di proxy-nya; percayai header X-Forwarded-* darinya
+        $middleware->trustProxies(at: '*');
+
         $middleware->alias([
             'peran' => \App\Http\Middleware\CekPeran::class,
         ]);

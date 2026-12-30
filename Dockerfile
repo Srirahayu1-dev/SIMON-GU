@@ -5,7 +5,8 @@ FROM dunglas/frankenphp:1-php8.4-bookworm AS base
 WORKDIR /app
 
 RUN cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
-    && install-php-extensions pdo_mysql mbstring bcmath gd intl zip exif opcache
+    && install-php-extensions pdo_mysql mbstring bcmath gd intl zip exif opcache \
+    && printf 'upload_max_filesize=12M\npost_max_size=13M\n' > "$PHP_INI_DIR/conf.d/uploads.ini"
 
 # Tahap instalasi Composer
 FROM base AS dependencies
